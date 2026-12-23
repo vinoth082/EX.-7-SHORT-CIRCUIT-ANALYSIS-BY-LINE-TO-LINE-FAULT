@@ -31,5 +31,7 @@ neglected.
 <img width="952" height="313" alt="image" src="https://github.com/user-attachments/assets/cf5e070a-5123-4a49-acf4-33ffb2620a2e" />
 
 # OUTPUT:
+
+<img width="651" height="434" alt="image" src="https://github.com/user-attachments/assets/32179715-053f-45ac-92f2-31f1f351259e" />
 # RESULT:
 Thus short circuit analysis by line to line fault is performed in etap software and the output is verified.
